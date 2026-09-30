@@ -1,0 +1,21 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:#0B0F19 ;
+    color: #F8FAFC ;
+}
+header {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+header p{
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+img{
+    width: 250px;
+    margin-bottom: 60px;
+}
