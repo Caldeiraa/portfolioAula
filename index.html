@@ -1,24 +1,31 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<link rel="stylesheet" href="index.css">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
     <title>Portfólio - Murilo Caldeira</title>
+
+    <!-- Fonte moderna do Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Arquivo de estilos CSS -->
+    <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
 
-    <header>
+    <header id="inicio">
         <h1>Murilo Caldeira</h1>
-        <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
-        <img src="fotoinsta.png" alt="">
+        <p class="subtitulo">Estudante de Análise e Desenvolvimento de Sistemas</p>
+        <img src="3x4.jpg" alt="Foto de Murilo Caldeira">
         <nav>
-            <a href="#sobre">Sobre mim</a> |
-            <a href="#formacao">Formação</a> |
-            <a href="#conhecimentos">Conhecimentos</a> |
+            <a href="#sobre">Sobre mim</a>
+            <a href="#formacao">Formação</a>
+            <a href="#conhecimentos">Conhecimentos</a>
+            <a href="#projetos">Projetos</a>
             <a href="#contato">Contato</a>
         </nav>
     </header>
@@ -63,7 +70,7 @@
         <section id="conhecimentos">
             <h2>Conhecimentos</h2>
             <p>Conhecimentos tecnicos:</p>
-            <ul>
+            <ul class="skills-list">
                 <li>HTML</li>
                 <li>CSS</li>
                 <li>JavaScript</li>
@@ -88,13 +95,13 @@
             <h2>Projetos acadêmicos</h2>
 
             <p>
-                Alguns dos principais projetos academicos que fiz:
+                Alguns dos principais projetos acadêmicos que fiz:
             </p>
 
-            <ul>
-                <li><a href="https://github.com/Caldeiraa/gastroFlow">GastroFlow</a></li>
-                <li><a href="https://github.com/Caldeiraa/plusTicket">PlusTicket</a></li>
-                <li><a href="https://churrascariapizzaria7.vercel.app/">ChurrascariaPizzaria7</a></li>
+            <ul class="projetos-list">
+                <li><a href="https://github.com/Caldeiraa/gastroFlow" target="_blank">GastroFlow</a></li>
+                <li><a href="https://github.com/Caldeiraa/plusTicket" target="_blank">PlusTicket</a></li>
+                <li><a href="https://churrascariapizzaria7.vercel.app/" target="_blank">ChurrascariaPizzaria7</a></li>
             </ul>
         </section>
 
@@ -108,13 +115,23 @@
             </p>
 
             <p>
-                <strong>E-mail:</strong> mirilo.bxd@gmail.com
+                <strong>E-mail:</strong>
+                <a href="mailto:mirilo.bxd@gmail.com">
+                    mirilo.bxd@gmail.com
+                </a>
             </p>
 
             <p>
                 <strong>GitHub:</strong>
                 <a href="https://github.com/Caldeiraa" target="_blank">
                     github.com/Caldeiraa
+                </a>
+            </p>
+
+            <p>
+                <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/murilo-caldeira-sousa-790581277/" target="_blank">
+                    LinkedIn.com
                 </a>
             </p>
         </section>
@@ -130,7 +147,9 @@
 
 
     </footer>
-
+    <a href="#inicio" class="btn-voltar-topo">
+        ⬆ Voltar ao início
+    </a>
 </body>
 
 </html>
